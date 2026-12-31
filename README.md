@@ -59,6 +59,19 @@ The subject supports `{name}` and `{company}`. The default batch size is 10.
 Successful sends and permanently rejected addresses move to `recipients_used.csv`;
 temporary failures stay in the queue. Review failed sends before retrying.
 
+### Sample email body
+
+Paste this HTML into the **Email** field. Replace the project sentence with
+your own experience and keep the placeholders for personalization.
+
+```html
+<p>Hi {greeting},</p>
+<p>I'm interested in software engineering internships at <strong>{company}</strong>.</p>
+<p>I recently built a Python app that turns CSV files into weekly sales reports.</p>
+<p>Could you point me to the right person to contact about internship openings?</p>
+<p>Thanks,<br>{name}<br>{email}</p>
+```
+
 ## Command line (optional)
 
 Copy `.env.example` to `.env`, `template.example.html` to `template.html`, and
