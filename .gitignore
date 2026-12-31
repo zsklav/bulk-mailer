@@ -1,0 +1,36 @@
+# Local credentials and personal settings
+.env
+.env.*
+!.env.example
+
+# Contact lists, attachments, custom emails and generated reports
+*.csv
+*.pdf
+*.doc
+*.docx
+*.html
+!template.example.html
+attachments/
+analytics/
+reports/
+*.log
+*.out
+*.tmp
+*.bak
+*.backup
+sent_emails.json
+email_tracking.db
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
